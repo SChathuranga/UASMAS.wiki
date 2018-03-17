@@ -1,5 +1,10 @@
 # Welcome to the UASMAS wiki!
 
+### Completed Modules
+* Login
+* Sign Up
+* Home
+
 ### Modules in Progress
 * Doctor registration
 * Institute registration
@@ -10,6 +15,7 @@
 * Notifications module
 * Doctor Edit/Delete/View
 * Institute Edit/Delete/Block/View
+* Setup the app flow
 
 ***
 
